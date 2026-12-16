@@ -1,0 +1,23 @@
+weed/filer/filer_notify_append_compress_test.go
+  s_7f71f5f97eb052::t_75c2a1de2404a8 204-211,213
+  s_7f71f5f97eb052::t_dae0cd76eea5e2 212
+  s_7f71f5f97eb052::t_0ab8fe1b74b2d6 214-217
+weed/filer/filer_notify_append.go
+  s_7f71f5f97eb052::t_dae0cd76eea5e2 179-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2609186f5eaff9c56d761829a36ac7701c1bd7e3",
+  "prompts": {},
+  "sessions": {
+    "s_7f71f5f97eb052": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e05-66d8-73d1-ac62-cf0424ad93af",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
